@@ -37,7 +37,7 @@ win(string (command)) -> save current page state & custom commands (globals: dat
 	lim(num,min,max) -> limit number range
 	bool(str) -> string boolean
 # Canvas.js
-## Module.js required
+### Module.js required
 grb(element) -> grab a canvas element
 	mov(!x,!y) -> move pen to (x,y)
 	mov(null,50) -> go 50 pixels down
