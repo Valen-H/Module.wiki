@@ -1,3 +1,4 @@
+# Module.js
 win(string (command)) -> save current page state & custom commands (globals: dat = page data,Win = command(s))
 	ele(string (query),parent) object -> css query to a node e.x.: ele("#id.class tag[1],body*")
 	mas(string (command),array,condition (command)) array -> run command for each element of the array - element will take the place of "@" symbol(s) (you can append escape sequences to it to prohibit translation) e.x.: mas("clr(@,500)",ele("**"))
@@ -35,3 +36,61 @@ win(string (command)) -> save current page state & custom commands (globals: dat
 	Array.shf() -> shuffle
 	lim(num,min,max) -> limit number range
 	bool(str) -> string boolean
+# Canvas.js
+## Module.js required
+grb(element) -> grab a canvas element
+	mov(!x,!y) -> move pen to (x,y)
+	mov(null,50) -> go 50 pixels down
+	mov(50) -> go 50 pixels right
+	mov(50,50,true) -> go 50 pixels right and 50 down
+	ln(x,!y,!X,!Y) -> draw line from pen position (or (X,Y) if set) to (x,y)
+	stl(!color,!(stroke/fill)) -> change paint (leave arguement blank for random color)
+	wdt(!width) -> set line width (leave blank for random between 1 and 20)
+	txt(text,x,y,!fill/stroke) -> draw text
+	cur(x1,y1,x2,y2,x,y) -> bezier curve
+	cur (x,y,x1,y1) -> quadratic curve
+	ark(x,x,radius,startAngle,endAngle,!arc/tangentArc,!X,!Y) -> circle
+	rct(x,y,dx,dy,!(store/fill/stroke)) -> rectangle (undefined=store,0/false/null/""=stroke,1/true=fill)
+	stk(!fill/stroke) -> stroke
+	grd(x,y,dx,dy,"0:white,1:black") -> linear gradient
+	grd(x,y,r,x1,y1,r1,"0:cyan,.4:grey,1:magenda") -> radial gradient
+	img("src");this.draw(x,y,dx,dy) -> draw image
+	ld([a,b,c...]) -> line dashing
+	scr(!x,!y,!iframe) -> resize canvas/iframe
+	scr() -> fullscreen
+	frm(code) -> control a second canvas for simultaneous animations
+	scl(!x,!y) -> scale
+	trn(x,y) -> reposition axis (translate), total translation value is stored inside global "trns"
+	rot(r) -> rotate
+	dlt(x,y,dx,dy) -> erase square part of canvas
+	lc(!(lineCap/lineJoin),!((butt/bevel)/(square/mitter)/round)) -> line ending or intercept
+	alp(percent/0-1) -> transparency if drawing
+	cop(type) -> global composite operation
+	eff(type,a,b,c,d) -> add effects
+	drg() -> add translation on drag
+	zom() -> add scaling on pinch
+	sha(x,y,color,blur) -> shadow
+	clp(x,y,r) -> clip circle
+	clp(x,y,dx,dy) -> clip square
+	clp() -> clip path
+	edt(imagedata,command) -> process pixels
+	b/beg() -> begin path
+	c/cls() -> close path
+	s/str() -> save
+	r/rst() -> restore
+	e/exp() -> export/copy canvas
+	d[x,y] -> current pen position
+	can -> canvas
+	pen -> canvas 2d context
+	x -> canvas width
+	y -> canvas height
+	X -> innerWidth
+	Y -> innerHeight
+	Xx -> screen width
+	Yy -> screen height
+	UA -> User Agent
+	mobile -> bool
+	un -> measurement unit [x/Xx,y/Yy]
+	dif -> smallest dimension of page
+	Dif -> smallest dimension of screen
+	auto -> true/false defines if stk() and beg() happen automatically
