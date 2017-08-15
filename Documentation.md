@@ -29,13 +29,14 @@ win(string (command)) -> save current page state & custom commands (globals: dat
 	ins(object) -> inspect object
 	dup(string,times) -> repeat string pattern
 	alt(boolean) -> alternate boolean value
-	sig(number) -> signum (+1/-1)
+	sig(number) -> signum (+1/-1/0)
 	.rmv(index) -> remove item from array/string
 	Array.pure() -> grab array value instead of pointer
 	Image.data() -> export image as base64
 	Array.shf() -> shuffle
-	lim(num,min,max) -> limit number range
+	Number..lim(min,max) -> limit number range
 	bool(str) -> string boolean
+	par(func,num,nam,cod) -> create number with specific number of params... E.x. : par("func",5,"param",function(){alert(param2)}||"alert(param2)") - func=function func(param1,param2,param3,param4,param5,param,param0){alert(param2)}
 # Canvas.js
 ### Module.js required
 grb(element) -> grab a canvas element
