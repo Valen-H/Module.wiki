@@ -152,4 +152,45 @@ Dif -> smallest dimension of screen.
 DIF -> smallest dimension of canvas.  
 off -> canvas offset difference [x,y].  
 Off -> canvas offset [x,y].  
-auto -> true/false defines if stk() and beg() happen automatically.
+auto -> true/false defines if stk() and beg() happen automatically.  
+.nobreak, nobr, nbr, nobreak  
+.fullscreen v  
+.fullpage %  
+.maxw %  
+.maxh %  
+.fullw v  
+.fullh v  
+.center, center  
+.flexr, .flexc, .flex, .iflex, .iflexr, .iflexc  
+.over  
+.under  
+.scroll  
+.scrollY  
+.scrollX  
+.noscroll  
+.resize  
+.resizeX  
+.resizeY  
+.noresize  
+.fixed  
+.hidden  
+.visible  
+.animation, .spinner, canvas, svg  
+.italic  
+.bold  
+.block  
+.inline  
+.rune, r  
+.lsd  
+.transparent  
+.opaque  
+.blurout  
+.rounded, .rounded:visited, .rounded:link  
+.zoom  
+.spinner, .spin  
+.sepia  
+.grey  
+.full  
+.fade, .blink  
+.zoomer  
+.loading
